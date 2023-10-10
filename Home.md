@@ -8,4 +8,6 @@ The goals of this wiki are the following:
 * Explain more about the "other data" section
 
 Links to each section:
-[Bugs, glitches and exploits fixed](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
+1. [Bugs, glitches and exploits fixed](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
+2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Hack-data)
+3. [Other data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Other-data)
