@@ -11,3 +11,4 @@ Links to each section:
 1. [Bugs, glitches and exploits fixed](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
 2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Hack-data)
 3. [Other data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Other-data)
+4. [Curling Randomizer](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Curling-Randomizer)
