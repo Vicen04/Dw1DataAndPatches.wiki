@@ -58,7 +58,7 @@ Some of the steps show in the section "How is this done?" can be modified pretty
 This is completely possible, but it is going to require a lot of manual work.
 
 1. By changing the offset **14BB59D4** from "39" to "95", the code will check for Metal Mamemon rather than Penguinmon.
-2. By changing the offset **14BB5A50** from "D0 AB 84 24" to "58 B0 84 24", the code will overwrite for Metal Mamemon's name rather than Penguinmon's name.
+2. By changing the offset **14BB5A50** from "D0 AB 84 24" to "58 B0 84 24", the code will overwrite Metal Mamemon's name rather than Penguinmon's name.
 3. You're going to have to manually change all of the animations to their original value, then change the animations again to fit Metal Mamemon curling. I would recommend to check the animations sections of the wiki before attempting this.
 
 
