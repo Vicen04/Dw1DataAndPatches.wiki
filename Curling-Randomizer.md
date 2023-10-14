@@ -10,8 +10,11 @@ Video showing a bit of the randomizer (click on the image to open the video on Y
 ## What the randomizer does?
 
 The randomizer will modify the curling matches against Penguinmon, selecting a random digimon that will play against you.
+
 All of the digimon will have animations that more or less fit the game.
+
 It does not change anything else, it does not change the opponent when you play against Metal Mamemon.
+
 As an extra, it also puts in the right line one of the dialogues penguinmon had, which was displaced.
 
 
@@ -31,6 +34,7 @@ The randomizer works in the following way:
 ## Possible Issues
 
 * Some digimon will use animations that will displace them, this will make the disk move to a different place than the intended by the AI (Agumon and Gabumon being the most easy to spot).
+
 This is caused by me being unable to change the animation, since the game uses that animation at some point.
 * The line used for the digimon name in the dialogue has a 14 characters limit, some digimon will have the name a bit truncated
 * The Penguinmon image used next to the score could not be changed, so that may look weird.
