@@ -31,7 +31,7 @@ The randomizer works in the following way:
 ## Possible Issues
 
 * Some digimon will use animations that will displace them, this will make the disk move to a different place than the intended by the AI (Agumon and Gabumon being the most easy to spot).
-This is caused by me being unable to change the animation, since it is necessary animation in the game.
+This is caused by me being unable to change the animation, since the game uses that animation at some point.
 * The line used for the digimon name in the dialogue has a 14 characters limit, some digimon will have the name a bit truncated
 * The Penguinmon image used next to the score could not be changed, so that may look weird.
 * Since the dialogue is still the same, it may look awkward for some digimon.
