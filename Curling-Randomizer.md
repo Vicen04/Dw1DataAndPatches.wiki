@@ -82,7 +82,7 @@ You can just transform this randomizer in code that will just change the digimon
   * Change 14BB59E0 from "B5 8D 02 0C" to "XX 00 02 24" (XX is the value in hex of the digimon you want to transform Penguinmon into).
   * Make everything between **14BB59E5** to **14BB59FF** (both included) zeros.
 
-* To do it with Metal Mamemon, you will have to follow the steps above, do step 1 and step 2 from the earlier section and change the animations of the digimon you're transforming Metal Mamemon into.
+* To do it with Metal Mamemon, you will have to follow the steps above, do steps 1, 2 and 3 from the earlier section and change the animations of the digimon you're transforming Metal Mamemon into.
 
 Doing it with both at the same time would require extra code, feel free to use my code as a reference if you want to do a version with both.
 
