@@ -20,7 +20,7 @@ I'll add a few visual representations to help with the explanation:
 
 _Image showing all of the animation pointers for Digitamamon_ 
 
-When you use a Hex editor to locate the offset for the animations of a Digimon, the first byte will show you the lenght of the animation. The image shows highlighted all of the animations pointers and how the count of the bytes fits the first value from the offset.
+When you use a Hex editor to locate the offset for the animations of a Digimon, the first byte will show you the length of the animation. The image shows highlighted all of the animations pointers and how the count of the bytes fits the first value from the offset.
 
 ![Digimon World Animations example](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/70c4d81e-f1cb-4459-b81e-1727a2457cbe) 
 
