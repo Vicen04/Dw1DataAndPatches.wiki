@@ -69,8 +69,9 @@ I would recommend to read the "animations" section of the wiki to learn how to c
 This is completely possible, but it is going to require a lot of manual work.
 
 1. By changing the offset **14BB59D4** from "39" to "95", the code will check for Metal Mamemon rather than Penguinmon.
-2. By changing the offset **14BB5A50** from "D0 AB 84 24" to "58 B0 84 24", the code will overwrite Metal Mamemon's name rather than Penguinmon's name.
-3. You're going to have to manually change all of the animations to their original value, then change the animations again to fit Metal Mamemon curling. I would recommend to check the "animations" section inside "Other data" before attempting this.
+2. By changing the offset **14BB5A08** from "39" to "95", the code will set up the Model for Metal Mamemon to be deleted properly.
+3. By changing the offset **14BB5A50** from "D0 AB 84 24" to "58 B0 84 24", the code will overwrite Metal Mamemon's name rather than Penguinmon's name.
+4. You're going to have to manually change all of the animations to their original value, then change the animations again to fit Metal Mamemon curling. I would recommend to check the "animations" section inside "Other data" before attempting this.
 
 
 ### Transform this into just a fixed change for either Penguinmon or Metal Mamemon 
