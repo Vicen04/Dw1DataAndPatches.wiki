@@ -18,7 +18,7 @@ I'll add a few visual representations to help with the explanation:
 
 ![Animation Count](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/c10846dc-22aa-485f-a608-5500afe3945a)
 
-_Image showing all of the animation for Digitamamon_ 
+_Image showing all of the animation pointers for Digitamamon_ 
 
 When you use a Hex editor to locate the offset for the animations of a Digimon, the first byte will show you the lenght of the animation. The image shows highlighted all of the animations pointers and how the count of the bytes fits the first value from the offset.
 
