@@ -65,7 +65,7 @@ _An image showing Digitamamon original animations_
 _An image showing Digitamamon animations with the curling patch_ 
 
 
-This is the way I added animations to the digimon that did not have anything set for curling.
+This is the way I added animations to the digimon that did not have anything set for curling, the patch uses movement from the digimon as animations for curling too.
 
 
 * You can swap/overwrite animations:
