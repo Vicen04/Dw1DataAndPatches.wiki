@@ -16,7 +16,7 @@ The data in the text file is basically pointers that will let the game know, whi
 I'll add a few visual representations to help with the explanation:
 
 
-![Digimon World Animation Count](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/f8ce8e0c-c0af-4926-ad74-301e1847ca28)
+![Digimon World Animation Count](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/a533f75b-c867-4590-8ea3-9bc929f8e054)
 
 _Image showing all of the animation for Digitamamon_ 
 
