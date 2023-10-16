@@ -116,7 +116,7 @@ _Image with the data of one digimon highlighted from the movement "Bug" list_
 * In **light blue** the "position Y" relative to the node.
 * In **red** the "position Z" relative to the node.
 
-Some movement list do not need positions or even the node at all, since the movement is just an all hit attack:
+Some movement list do not need positions or even the node at all, since the movement is just an full area attack:
 
 ![DG dimension list](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/d07ac4b0-e06e-46b6-9a0a-ad79564ed6d8)
 
