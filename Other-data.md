@@ -26,7 +26,7 @@ When you use a Hex editor to locate the offset for the animations of a Digimon, 
 
 _Image with some pointers from Digitamamon highlighted_
 
-Each pointer uses a byte, the animation count starts at 0.
+Each pointer uses 4 bytes, the animation count starts at 0.
 
 From the image you can see:
 * Highlighted in **blue** the first animation pointer, numbered 0 and being a pointer to the idle animation, which also serves as a reference to know how many animations the model has.
@@ -90,5 +90,66 @@ In this example, I overwrote the animations pointers used by "Sonic Jab" and "Tr
 
 Each movement has a list with data, this data is used to check if a digimon is allowed to use the movement and how to spawn the movement. 
 
-Even if you change a movement to a digimon in its own data, if the digimon is not present in the list of the modified movement, the digimon will be fully unable to use that movement (the animation will play since it is not linked to that).
+Even if you change a movement from a digimon in its own data, if the digimon is not present in the list of the movement, the digimon will be fully unable to use that movement (the animation will play since it is not linked to that).
+
+## How to read the data
+
+When you look at any of the offsets from the list inside the "other data" folder, you may see something like this:
+
+![Movement list bug](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/1fa76142-3ce3-446a-ab22-1632eac54201)
+
+_An image with data from the "Bug" list_
+
+
+Each section of the list uses 10 bytes, which are separated in pairs of 2 bytes for each kind of data.
+
+The way it is read, is the following:
+
+![Digimon World movement list example](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/8b009ded-1ef2-4476-8ddc-c1e30b41a03a)
+
+_Image with the data of one digimon highlighted from the movement "Bug" list_
+
+
+* In **yellow** the digimon value, in the case of that image, that's 111, which is Tentomon.
+* In **green** the node where the movement will get the relative position from, or to put in a simpler way, the body part where the movement will try to spawn at.
+* In **orange** the "position X" relative to the node.
+* In **light blue** the "position Y" relative to the node.
+* In **red** the "position Z" relative to the node.
+
+Some movement list do not need positions or even the node at all, since the movement is just an all hit attack:
+
+![DG dimension list](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/d07ac4b0-e06e-46b6-9a0a-ad79564ed6d8)
+
+_An image with data from the "DG Dimension" list_
+
+
+Also, the moves "Fire tower" and "Infinity burn" spawn in the enemy rather than the digimon.
+
+The list will keep reading data until it reaches a "FF" value when it tries to get a digimon value. Some list have repeated digimon, some even have digimon that never use the move anywhere: the lists in the examples have both Betamon, which never learns that moves in the game.
+
+
+Finishers also have their own list, but that ones are a bit different and mostly contain the digimon that uses the finisher, the animation of each finisher is also pretty much exclusive to each digimon.
+
+To end with this section, there's an extra list that you should be careful about:
+
+![Movement copy list](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/7169fec9-bcca-4d6e-8fa1-12c98beac2ff)
+
+_Image from the movement allowed copy list_
+
+
+This list will make the digimon use the value in the list rather than their own numeric value, this list starts with Agumon.
+
+Each value is 2 bytes long an it works as follows:
+* If a digimon has a "FF FF" it will use its own number when the movement list checks for it.
+* If a digimon has a different number there, it will use that value as the digimon value when it checks the list (for example, Snow Agumon uses Agumon's value).
+
+
+
+## What can you do with this data
+
+You can modify the moves from a digimon and then modify these list to make sure it works. 
+
+Before doing that, you also have to make sure that the movement does not after the finisher or it will not play any animation, also make sure that the animation playing does not break the movement, you can always check the earlier section if you need to modify that.
+
+
 
