@@ -123,9 +123,11 @@ Some movement list do not need positions or even the node at all, since the move
 _An image with data from the "DG Dimension" list_
 
 
-Also, the moves "Fire tower" and "Infinity burn" spawn in the enemy rather than the digimon.
+Also, the moves "Fire tower" and "Infinity burn" spawn using the enemy rather than the digimon that used the move.
 
-The list will keep reading data until it reaches a "FF" value when it tries to get a digimon value. Some list have repeated digimon, some even have digimon that never use the move anywhere: the lists in the examples have both Betamon, which never learns that moves in the game.
+The list will keep reading data until it reaches a "FF" value when it tries to get a digimon value.
+
+Some lists have repeated digimon, it can even have digimon that never uses the move anywhere: the lists in the examples have both Betamon, which never learns that moves in the game.
 
 
 Finishers also have their own list, but that ones are a bit different and mostly contain the digimon that uses the finisher, the animation of each finisher is also pretty much exclusive to each digimon.
