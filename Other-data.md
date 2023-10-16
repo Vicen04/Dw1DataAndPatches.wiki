@@ -139,15 +139,15 @@ _Image from the movement allowed copy list_
 
 This list will make the digimon use the value in the list rather than their own numeric value, this list starts with Botamon, it ignores the Player.
 
-Each value is 2 bytes long an it works as follows:
+Each value is 2 bytes long and it works as follows:
 * If a digimon has a "FF FF" it will use its own number when the movement list checks for it.
 * If a digimon has a different number there, it will use that value as the digimon value when it checks the list (for example, Snow Agumon uses Agumon's value).
 
-
+This makes the lists shorter since the copies and the enemies that are mostly reskins of a digimon can just use the same data as the original digimon.
 
 ## What can you do with this data
 
-You can modify the moves from a digimon and then modify these list to make sure it works. 
+You can modify the moves from a digimon and then modify these lists to make sure it works. 
 
 Before doing that, you also have to make sure that the movement does not after the finisher or it will not play any animation, also make sure that the animation playing does not break the movement, you can always check the earlier section if you need to modify that.
 
