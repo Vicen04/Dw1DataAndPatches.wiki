@@ -87,3 +87,8 @@ In this example, I overwrote the animations pointers used by "Sonic Jab" and "Tr
 
 
 # Movements allowed in battle
+
+Each movement has a list with data, this data is used to check if a digimon is allowed to use the movement and how to spawn the movement. 
+
+Even if you add a movement to a digimon it did not have before in its own data, if the digimon is not present in the list of the modified movement, the digimon will be fully unable to use that movement (the animation will play since it is not linked to that).
+
