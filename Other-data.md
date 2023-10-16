@@ -137,7 +137,7 @@ To end with this section, there's an extra list that you should be careful about
 _Image from the movement allowed copy list_
 
 
-This list will make the digimon use the value in the list rather than their own numeric value, this list starts with Agumon.
+This list will make the digimon use the value in the list rather than their own numeric value, this list starts with Botamon, it ignores the Player.
 
 Each value is 2 bytes long an it works as follows:
 * If a digimon has a "FF FF" it will use its own number when the movement list checks for it.
