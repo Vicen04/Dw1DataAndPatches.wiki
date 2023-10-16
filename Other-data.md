@@ -149,7 +149,7 @@ This makes the lists shorter since the copies and the enemies that are mostly re
 
 You can modify the moves from a digimon and then modify these lists to make sure it works. 
 
-Before doing that, you also have to make sure that the movement does not after the finisher or it will not play any animation, also make sure that the animation playing does not break the movement, you can always check the earlier section if you need to modify that.
+Before doing that, you also have to make sure that you're not adding a movement after the finisher in the digimon data or it will not play any animation (with the exceptions of Machinedramon and MegaSeadramon which can have 1 move after the finisher), also make sure that the animation playing does not break the movement, you can always check the "Animations" section if you need to modify that.
 
 
 
