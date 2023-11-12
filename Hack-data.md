@@ -43,3 +43,25 @@ Lastly, you will have to add animations to the original digimon model, so it can
 
 
 # Evolution and other miscellaneous changes
+
+In progress
+
+
+# Moves/tech boost
+
+This is a change that adds a new mechanic to the game, now each digimon can have a specific tech boosted.
+
+## How to change this
+
+The code does all the work for you, so you only have to change some of the digimon data to select a move and the amount of boost you would like, the boost is added to that tech damage.
+
+There are two changes you can do to the code:
+
+* 14CCFF8C Colour for a Tech you have selected and has a boost
+* 14CCFFEC Colour for the Tech data boosted
+
+Both can be changed, I recommend to use either the current value "07"(blue), or use the value 10 (salmon), there are other colours, but are quite difficult to see (such as a lighter white or black). 
+
+![Tech example](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/5064ed12-2b2f-4d14-9273-c44525e0edfc)
+
+_**The tech selected is at the top, the tech data shown at the bottom**_
