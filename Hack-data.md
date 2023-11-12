@@ -51,6 +51,14 @@ In progress
 
 This is a change that adds a new mechanic to the game, now each digimon can have a specific tech boosted.
 
+## How this was done
+
+I noticed there was some code inside the game that is never used, but it is always stored in memory for some reason, I decided to just replace that with new code to add a new mechanic. 
+
+The raise data also had 3 bytes that are never used, I decided to give them a use, 1 byte dedicated to select a technique and the other 2 bytes are used to set the amount of boost.
+
+There has been a few tests and the game works correctly; I have not tested everything, but I'm pretty sure that code is not used anywhere, I never found any reference to it.
+
 ## How to change this
 
 The code does all the work for you, so you only have to change some of the digimon data to select a tech and the amount of boost you would like, the boost is added to that tech damage. 
