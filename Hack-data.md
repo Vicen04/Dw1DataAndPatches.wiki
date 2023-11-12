@@ -53,7 +53,9 @@ This is a change that adds a new mechanic to the game, now each digimon can have
 
 ## How to change this
 
-The code does all the work for you, so you only have to change some of the digimon data to select a move and the amount of boost you would like, the boost is added to that tech damage.
+The code does all the work for you, so you only have to change some of the digimon data to select a tech and the amount of boost you would like, the boost is added to that tech damage. 
+
+All of the offsets for each digimon are listed in the "Moves boost" file inside the "hack data" folder.
 
 There are two changes you can do to the code:
 
@@ -65,3 +67,4 @@ Both can be changed, I recommend to use either the current value "07"(blue), or 
 ![Tech example](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/5064ed12-2b2f-4d14-9273-c44525e0edfc)
 
 _**The tech selected is at the top, the tech data shown at the bottom**_
+
