@@ -38,7 +38,7 @@ Lastly, you will have to add animations to the original digimon model, so it can
 
 ### Limitations
 
-* The partner digimon you can use are mostly limited to digimon that can battle, or the model will just be able to walk and not much else (this means no Jijimon, Master Tyrannomon...).
+* The partner digimon you can use will be limited to digimon that can battle, or the model will just be able to walk and not much else (this means no Jijimon, Master Tyrannomon...).
 * The digimon will be limited by the amount of movements it originally had, you cannot add more movements (unless the model lets you, like Machinedramon), but you can try to substitute movements.
 
 
