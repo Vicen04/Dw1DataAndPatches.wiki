@@ -67,10 +67,10 @@ All of the offsets for each digimon are listed in the "Moves boost" file inside 
 
 There are two changes you can do to the code:
 
-* 14CCFF8C Colour for a Tech you have selected and has a boost
-* 14CCFFEC Colour for the Tech data boosted
+* 14CCFEBC Colour for a Tech you have selected and has a boost
+* 14CCFF18 Colour for the Tech data boosted
 
-Both can be changed, I recommend to use either the current value "07"(blue), or use the value 10 (salmon), there are other colours, but are quite difficult to see (such as a lighter white or black). 
+Both can be changed, I recommend to use either the current value "07"(blue), or use the value "10" (salmon), there are other colours, but are quite difficult to see (such as a lighter white or black). 
 
 ![Tech example](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/5064ed12-2b2f-4d14-9273-c44525e0edfc)
 
