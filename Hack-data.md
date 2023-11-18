@@ -1,10 +1,11 @@
 # Introduction
 
 This page will provide explanations about the hack as well as some offsets that anyone can easily change using a Hex editor to modify the hack itself.
-It will be divided in two sections:
+It will be divided in three sections:
 
 * Add an extra playable digimon
 * Evolution and other miscellaneous changes
+* Moves/tech Boost
 
 
 # Add an extra digimon
@@ -44,8 +45,136 @@ Lastly, you will have to add animations to the original digimon model, so it can
 
 # Evolution and other miscellaneous changes
 
-In progress
+This is the first change that was done to the game, it just started as the evolution patch with the fusion of two functions to improve the old code from the evolutions.
 
+Originally I just planned to add Panyjamon, Gigadramon and Metal Etemon as natural evolutions, but it evolved into a lot more.
+
+
+## How this was done?
+
+It was mostly thanks to the now unused code from the evolutions, which could just be rewritten to upgrade other sections of the game.
+
+Recently I found another function with a lot of code that is never used, which half of it became the Moves/Tech Boost hack and the other half is just chart improvements.
+
+The code and a few details about these changes can be found in the repository.
+
+## Possible changes
+
+### Evolution changes
+I'll list a few offsets that can be modified safely:
+
+* 14D19D80 Panyjamon Evolution target override (two bytes):
+
+      It works in the following way:
+
+              if (digimonType == 63)  //Panjamon
+
+                  targetDigimon = targetDigimon + value in the offset; 
+
+     The value in the hack is FF (-1), which would make it read Machinedramon, if you want to change this to a different one, just modify that value.
+
+* 14D19A84 Panyjamon requirement stat overwrite 1 (Uses Leomon, a byte)
+* 14D19A94 Gigadramon requirement stat overwrite 1 (Uses Megadramon, a byte)
+* 14D19AA4 Metal Etemon requirement stat overwrite 1 (Uses Etemon, a byte)
+
+* 14D19AC8 Panyjamon requirement stat overwrite 2 (Uses Leomon, a byte)
+* 14D19AD8 Gigadramon requirement stat overwrite 2 (Uses Megadramon, a byte)
+* 14D19AE8 Metal Etemon requirement stat overwrite 2 (Uses Etemon, a byte)
+
+* 14B9740C Added lifetime after you evolve to ultimate (two bytes)
+
+
+### Chart changes
+
+* 14D643EE & 14D6443E New colour (two bytes): just change this if you prefer the extra digimon to render with a different colour. You'll have to experiment.
+
+* 14CCFFF4 & 14CCFF40 Panyjamon chart exception (a byte): change this to FF if you want to stop Panyjamon from reading another digimon evolution target to display in the chart.
+
+* 14CCFF48 Panyjamon chart evolution target 1 (a byte): change this value to select the digimon data Panjyamon should use to render its evolutions in the chart 
+
+* 14CD000C Panyjamon chart evolution target 2 (two bytes): change this value to select the digimon data Panjyamon should use to render its evolutions in the chart, this one is different, since it only works in negative multiple of 11 (-11 which then targets Machinedramon, -22 would be MegaSeadramon and so on...)
+
+* 14D19D3C Panyjamon Pre Evolutions in the chart (5 different, 1 byte each): you can change these, a FF means no digimon
+* 14D19D41 Gigadramon Pre Evolutions in the chart (5 different, 1 byte each): you can change these, a FF means no digimon
+* 14D19D46 Metal Etemon Pre Evolutions in the chart (5 different, 1 byte each): you can change these, a FF means no digimon
+
+
+![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/d4410534-b64e-4e9a-bb4d-60e5f1626ed1)
+
+_Example of the chart_
+
+
+### Factorial Town changes
+Here are the offsets that can be modified safely:
+
+- Offset to change the digimon that can evolve in Factorial Town (just a byte):
+* 14D19DAC digimon 1 (Greymon)
+* 14D19DB4 digimon 2 (Seadramon)
+* 14D19DBC digimon 3 (Elecmon)
+* 14D19DC4 digimon 4 (Devimon)
+* 14D19DCC digimon 5 (Etemon)
+* 14D19DD4 digimon 6 (Leomon)
+* 14D19DDC digimon 7 (Nanimon) (this one will use the original evolutions)
+
+
+- Offset to change the evolutions the digimon can have (just a byte):
+
+1) 50% chance (MetalMamemon):
+* Digimon 1:
+     14D19E6C digimon value (Greymon)
+     14D19E78 digimon to evolve (Metal Greymon)
+* Digimon 2:
+     14D19E74 digimon value (Seadramon)
+     14D19E84 digimon to evolve (Gigadramon)
+* Digimon 3:
+     14D19E80 digimon value (Elecmon)
+     14D19E90 digimon to evolve (Unimon)
+* Digimon 4:
+     14D19E8C digimon value (Devimon)
+     14D19E9C digimon to evolve (Andromon)
+* Digimon 5:
+     14D19E98 digimon value (Etemon)
+     14D19EA8 digimon to evolve (Metal Etemon)
+* Digimon 6:
+     14D19EA4 digimon value (Leomon)
+     14D19EB4 digimon to evolve (Panyjamon)
+
+2) 10% chance:
+* Digimon 1:
+     14D19E10 digimon value (Greymon)
+     14D19E1C digimon to evolve (Machinedramon, 3E)
+* Digimon 2:
+     14D19E18 digimon value (Seadramon)
+     14D19E28 digimon to evolve (Machinedramon, 3E)
+* Digimon 3:
+     14D19E24 digimon value (Elecmon)
+     14D19E34 digimon to evolve (Panyjamon)
+* Digimon 4:
+     14D19E30 digimon value (Devimon)
+     14D19E40 digimon to evolve (Vademon)
+* Digimon 5:
+     14D19E3C digimon value (Etemon)
+     14D19E4C digimon to evolve (Andromon)
+* Digimon 6:
+     14D19E48 digimon value (Leomon)
+     14D19E58 digimon to evolve (Adromon)
+
+
+![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/a7047d70-b61a-4a37-b46a-df1678fe2586)
+
+_Elecmon being accepted for a remodel_
+
+## Possible Issues
+
+Due to the extra digimon having their digimon adquired flags shared with some Jijimon dialogue, three minor glitches were created:
+* If you obtain Panyjamon before speaking with Jijimon about the recruitment of Agumon, the game will skip that dialogue. If you recruit Agumon and speak about Jijimon about it, the game will show Panyjamon in the chart even if you never obtained it.
+* If you obtain Gigadramon before speaking with Jijimon about the recruitment of Betamon, the game will skip that dialogue. If you recruit Betamon and speak about Jijimon about it, the game will show Gigadramon in the chart even if you never obtained it.
+* If you obtain Metal Etemon before speaking with Jijimon about the recruitment of Greymon, the game will skip that dialogue. If you recruit Greymon and speak about Jijimon about it, the game will show Metal Etemon in the chart even if you never obtained it.
+
+
+## Other data
+
+Any other data that I believe it is relevant, can be found inside the file.
 
 # Moves/tech boost
 
