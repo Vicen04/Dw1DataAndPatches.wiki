@@ -121,43 +121,43 @@ Here are the offsets that can be modified safely:
 
 1) 50% chance (MetalMamemon):
 * Digimon 1:
-     14D19E6C digimon value (Greymon)
-     14D19E78 digimon to evolve (Metal Greymon)
+     * 14D19E6C digimon value (Greymon)
+     * 14D19E78 digimon to evolve (Metal Greymon)
 * Digimon 2:
-     14D19E74 digimon value (Seadramon)
-     14D19E84 digimon to evolve (Gigadramon)
+     * 14D19E74 digimon value (Seadramon)
+     * 14D19E84 digimon to evolve (Gigadramon)
 * Digimon 3:
-     14D19E80 digimon value (Elecmon)
-     14D19E90 digimon to evolve (Unimon)
+     * 14D19E80 digimon value (Elecmon)
+     * 14D19E90 digimon to evolve (Unimon)
 * Digimon 4:
-     14D19E8C digimon value (Devimon)
-     14D19E9C digimon to evolve (Andromon)
+     * 14D19E8C digimon value (Devimon)
+     * 14D19E9C digimon to evolve (Andromon)
 * Digimon 5:
-     14D19E98 digimon value (Etemon)
-     14D19EA8 digimon to evolve (Metal Etemon)
+     * 14D19E98 digimon value (Etemon)
+     * 14D19EA8 digimon to evolve (Metal Etemon)
 * Digimon 6:
-     14D19EA4 digimon value (Leomon)
-     14D19EB4 digimon to evolve (Panyjamon)
+     * 14D19EA4 digimon value (Leomon)
+     * 14D19EB4 digimon to evolve (Panyjamon)
 
 2) 10% chance:
 * Digimon 1:
-     14D19E10 digimon value (Greymon)
-     14D19E1C digimon to evolve (Machinedramon, 3E)
+     * 14D19E10 digimon value (Greymon)
+     * 14D19E1C digimon to evolve (Machinedramon, 3E)
 * Digimon 2:
-     14D19E18 digimon value (Seadramon)
-     14D19E28 digimon to evolve (Machinedramon, 3E)
+     * 14D19E18 digimon value (Seadramon)
+     * 14D19E28 digimon to evolve (Machinedramon, 3E)
 * Digimon 3:
-     14D19E24 digimon value (Elecmon)
-     14D19E34 digimon to evolve (Panyjamon)
+     * 14D19E24 digimon value (Elecmon)
+     * 14D19E34 digimon to evolve (Panyjamon)
 * Digimon 4:
-     14D19E30 digimon value (Devimon)
-     14D19E40 digimon to evolve (Vademon)
+     * 14D19E30 digimon value (Devimon)
+     * 14D19E40 digimon to evolve (Vademon)
 * Digimon 5:
-     14D19E3C digimon value (Etemon)
-     14D19E4C digimon to evolve (Andromon)
+     * 14D19E3C digimon value (Etemon)
+     * 14D19E4C digimon to evolve (Andromon)
 * Digimon 6:
-     14D19E48 digimon value (Leomon)
-     14D19E58 digimon to evolve (Adromon)
+     * 14D19E48 digimon value (Leomon)
+     * 14D19E58 digimon to evolve (Adromon)
 
 
 ![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/a7047d70-b61a-4a37-b46a-df1678fe2586)
