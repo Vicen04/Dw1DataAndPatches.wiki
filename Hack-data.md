@@ -205,3 +205,33 @@ Both can be changed, I recommend to use either the current value "07"(blue), or 
 
 _**The tech selected is at the top, the tech data shown at the bottom**_
 
+
+# Royal Cup and other tournament changes
+
+An unplanned update, I just wondered why the Gigadramon mini sprite was not showing in the tournaments and this is the result.
+
+The Royal cup will include any digimon up to WaruSeadramon (not included).
+
+If Machinedramon appears, it will look like garbage data in the mini sprite, this is kinda unintended but it doesn't look bad in my opinion.
+
+
+## How this was done?
+
+It is basically a fix to a few errors and the addition of the Royal Cup in the daily tournament schedule. Not much to explain since that is already shown in the code.
+
+## What can be changed
+
+Here are the following offsets that can be safely changed:
+
+* 14C7F2D6 Tournament Royal Stat base, just change this if you want an easier/harder cup, the default is 400 (is a lot).
+
+* 14D1E138 Change this byte if you want to get the rewards from a different cup, the default is the Grade S.
+
+* 14C57634 Babies/in-training stats multiplier, just a byte.
+
+* 14C5760C Babies/in-training stats divisor, just a byte.
+
+* 14C58274 Digimon that will appear in place of WereGarurumon, as an opponent NPC.
+
+* 14C5F110 Digimon sprite to render in place of WereGarurumon, the default is 112 (Machinedramon in that sprite sheet).
+
