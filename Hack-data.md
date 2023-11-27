@@ -6,6 +6,7 @@ It will be divided in three sections:
 * Add an extra playable digimon
 * Evolution and other miscellaneous changes
 * Moves/tech Boost
+* Royal Cup and other tournament changes
 
 
 # Add an extra digimon
