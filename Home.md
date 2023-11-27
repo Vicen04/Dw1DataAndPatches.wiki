@@ -1,7 +1,5 @@
 # Welcome to the Dw1DataAndPatches wiki!
 
-**This wiki is still in progress**
-
 The goals of this wiki are the following:
 * Explain more about the glitches that have been fixed.
 * Explain in a more detailed way how the changes from my hack work and also provide information about how to modify my hack
