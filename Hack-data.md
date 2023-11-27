@@ -232,7 +232,7 @@ Here are the following offsets that can be safely changed:
 
 * 14C5760C Babies/in-training stats divisor, just a byte.
 
-* 14C58274 Digimon that will appear in place of WereGarurumon, as an opponent NPC.
+* 14C5827C Digimon that will appear in place of WereGarurumon, as an opponent NPC.
 
 * 14C5F110 Digimon sprite to render in place of WereGarurumon, the default is 112 (Machinedramon in that sprite sheet).
 
