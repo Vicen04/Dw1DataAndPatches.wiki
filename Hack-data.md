@@ -9,6 +9,11 @@ It will be divided in three sections:
 * Royal Cup and other tournament changes
 
 
+### Here's a video showing a bit of the hack
+[![Digimon World Vice video](http://img.youtube.com/vi/WrShLqYb3hM/0.jpg)](http://www.youtube.com/watch?v=WrShLqYb3hM "Digimon World Vice Showcase")
+
+
+
 # Add an extra digimon
 
 This is a change that allowed me to add an extra partner digimon, this is not done by adding new data, but rather by using the unused leftover data from WereGarurumon.
