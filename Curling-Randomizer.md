@@ -26,7 +26,7 @@ The randomizer works in the following way:
 1. Checks if you're playing against Penguinmon.
 2. If you're playing against Penguinmon, deletes Penguinmon's model.
 3. A random number between 0 and 113 is generated (which compressed almost all of the digimon you can battle against).
-4. If the number is 0 (Player) it will change to 115 (Machinedramon), if the number is 62 (WereGarurumon) it will change to  117 (Jijimon).
+4. If the number is 0 (Player) it will change to 115 (Machinedramon), if the number is 62 (WereGarurumon) it will change to a random number between 117 adn 120 (Jijimon to King Sukamon).
 5. Uses the random value generated to load a digimon model.
 6. Uses the random value generated to overwrite the name shown in the curling dialogue.
 
@@ -86,4 +86,27 @@ You can just transform this randomizer in code that will just change the digimon
 
 Doing it with both at the same time would require extra code, feel free to use my code as a reference if you want to do a version with both.
 
+# JP randomizer
 
+This randomizer works in a slighty different way:
+1. The script has been changed, so Penguinmon never loads.
+2. Checks if you're playing against MetalMamemon.
+3. If you're playing against MetalMamemon, ignore the next steps.
+4. A random number between 0 and 113 is generated (which compressed almost all of the digimon you can battle against).
+5. If the number is 0 (Player) it will change to 115 (Machinedramon), if the number is 62 (WereGarurumon) it will change to a random number between 117 adn 120 (Jijimon to King Sukamon).
+7. Uses the random value generated to overwrite the name shown in the curling dialogue.
+
+It also has a few diferent animations for 2 digimon (Shellmon and Ninjamon)
+
+## Possible Issues
+The issues are more or less the same, with this difference:
+* The character limit is 10 characters this time, so the names will be even shorter.
+
+# JP - ESP randomizer
+
+Funciona exactamente igual al parche de la version japonesa, pero tuve que hacer un par de cambios extra en el script ya que ha sido cambiado bastante.
+
+## Possible Issues
+Como la manera en que los nombres son renderizados es distinta a la versión JP, se notará mucho más que los nombres son más cortos, el resto de posibles problemas son el mismo.
+
+![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/341c6073-9e82-4dd5-943f-20cddb0d83a0)
