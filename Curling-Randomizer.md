@@ -27,7 +27,7 @@ The randomizer works in the following way:
 2. If you're playing against Penguinmon, deletes Penguinmon's model.
 3. A random number between 0 and 113 is generated (which compressed almost all of the digimon you can battle against).
 4. If the number is 0 (Player) it will change to 115 (Machinedramon), if the number is 62 (WereGarurumon) it will change to a random number between 117 adn 120 (Jijimon to King Sukamon).
-Vice Hack version: Here the random number will be between 1 and 120, then if the number is 62 (WereGarurumon) it will change to 122 (Hagurumon), if the number is 114 (empty) it will change to 123 (Tinmon).
+* Vice Hack version: Here the random number will be between 1 and 120, then if the number is 62 (WereGarurumon) it will change to 122 (Hagurumon), if the number is 114 (empty) it will change to 123 (Tinmon).
 5. Uses the random value generated to load a digimon model.
 6. Uses the random value generated to overwrite the name shown in the curling dialogue.
 
