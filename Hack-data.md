@@ -241,3 +241,22 @@ Here are the following offsets that can be safely changed:
 
 * 14C5F110 Digimon sprite to render in place of WereGarurumon, the default is 112 (Machinedramon in that sprite sheet).
 
+
+
+# Harder bosses and hardmode
+
+This changes the moveset of some of the bosses battles in the "harder bosses" version as well as it gives a boost to all the moves to the NPC digimon in the "hardmode" version.
+
+While the "harder bosses" can be implemented in vanilla, my hack or Maeson's hack, the "hardmode" is exclusive to my hack, due to the changes available thanks to the move expansion of some digimon that my hack has.
+
+
+## How this was done?
+The explanation may be a bit complex.
+
+It was quite a bit of work, since the NPC digimon have a limit due to the animations they will perform, most of the models only can perform the animations of the techs shown in the data, and not any more.
+An example would be this one:
+
+* WaruSeadramon can only perform the animations for the tech it has: Aurora Freeze, Giga Freeze, Winter Blast and Confused Storm (This last one is not even active), this hack managed to make it use the moves: Ice Statue, Giga Freeze, Aqua Magic and Mail Storme.
+
+I did replace the animations from the original techs with the animations from MegaSeadramon techs, which was possible because those two share basically the same skeleton, making the animations fully compatible. There was not much of a need for memory allocation expansion for the digimon since the code always allocates a bit of extra memory, which is enough for the usually small expansions in the size.
+
