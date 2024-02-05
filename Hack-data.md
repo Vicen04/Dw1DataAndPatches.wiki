@@ -245,6 +245,11 @@ Here are the following offsets that can be safely changed:
 
 # Harder bosses and hardmode
 
+Video showing a bit of the hack:
+
+[![Harder Bosses](http://img.youtube.com/vi/FLyGq90IMak/0.jpg)](http://www.youtube.com/watch?v=FLyGq90IMak "Digimon World harder bosses patch")
+
+
 This changes the moveset of some of the bosses battles in the "harder bosses" version as well as it gives a boost to all the moves to the NPC digimon in the "hardmode" version.
 
 While the "harder bosses" can be implemented in vanilla, my hack or Maeson's hack, the "hardmode" is exclusive to my hack, due to the changes available thanks to the move expansion of some digimon that my hack has.
