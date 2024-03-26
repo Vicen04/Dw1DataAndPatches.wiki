@@ -4,9 +4,19 @@ The goals of this wiki are the following:
 * Explain more about the glitches that have been fixed and the improvements.
 * Explain in a more detailed way how the changes from my hack work and also provide information about how to modify my hack
 * Explain more about the "other data" section
+* How to install the patch
 
 Links to each section:
 1. [Bugs, glitches, exploits fixed and improvements](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
 2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Hack-data)
 3. [Other data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Other-data)
 4. [Curling Randomizer](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Curling-Randomizer)
+
+
+
+## How to install the patch
+
+1. Obtain the game, it has to be in a bin/cue format
+2. Download PPF-O-matic from this link: https://www.romhacking.net/utilities/356/
+3. Download the necessary RAR files located at the releases.
+4 Use PPF-O-Matic to apply the patches to the BIN file ONLY.
