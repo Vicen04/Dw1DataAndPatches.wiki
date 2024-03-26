@@ -19,4 +19,4 @@ Links to each section:
 1. Obtain the game, it has to be in a bin/cue format
 2. Download PPF-O-matic from this link: https://www.romhacking.net/utilities/356/
 3. Download the necessary RAR files located at the releases.
-4 Use PPF-O-Matic to apply the patches to the BIN file ONLY.
+4. Use PPF-O-Matic to apply the patches to the BIN file ONLY.
