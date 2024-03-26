@@ -14,7 +14,7 @@ Links to each section:
 
 
 
-## How to install the patch
+## How to install the patches
 
 1. Obtain the game, it has to be in a bin/cue format
 2. Download PPF-O-matic from this link: https://www.romhacking.net/utilities/356/
