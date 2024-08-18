@@ -17,6 +17,11 @@ Links to each section:
 ## How to install the patches
 
 1. Obtain the game, it has to be in a **BIN/CUE format**
-2. Download PPF-O-matic from this link: [PPF-O-Matic](https://www.romhacking.net/utilities/356/)
-3. Download the necessary **PPF/RAR** files located at the releases.
-4. Use PPF-O-Matic to apply the patches only to the **BIN file**.
+
+### **Option 1**
+2. Use the installer I made: [Digimon patch installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Digimon_Installer)
+
+### **Option 2**
+2. Download PPF-O-matic 3
+3. Download the necessary **PPF/RAR** files located at the releases
+4. Use PPF-O-Matic to apply the patches only to the **BIN file**
