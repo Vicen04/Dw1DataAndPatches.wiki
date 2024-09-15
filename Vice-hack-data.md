@@ -110,10 +110,10 @@ I'll list a few offsets that can be modified safely:
 _Example of the chart_
 
 
-### Factorial Town changes
+### Factorial Town changes before 1.11.5 
 Here are the offsets that can be modified safely:
 
-- Offset to change the digimon that can evolve in Factorial Town (just a byte):
+Offset to change the digimon that can evolve in Factorial Town (just a byte):
 * 14D19DAC digimon 1 (Greymon)
 * 14D19DB4 digimon 2 (Seadramon)
 * 14D19DBC digimon 3 (Elecmon)
@@ -123,52 +123,140 @@ Here are the offsets that can be modified safely:
 * 14D19DDC digimon 7 (Nanimon) (this one will use the original evolutions)
 
 
-- Offset to change the evolutions the digimon can have (just a byte):
+Offset to change the evolutions the digimon can have (just a byte):
 
-1) 50% chance (MetalMamemon):
-* Digimon 1:
-     * 14D19E6C digimon value (Greymon)
-     * 14D19E78 digimon to evolve (Metal Greymon)
-* Digimon 2:
-     * 14D19E74 digimon value (Seadramon)
-     * 14D19E84 digimon to evolve (Gigadramon)
-* Digimon 3:
-     * 14D19E80 digimon value (Elecmon)
-     * 14D19E90 digimon to evolve (Unimon)
-* Digimon 4:
-     * 14D19E8C digimon value (Devimon)
-     * 14D19E9C digimon to evolve (Andromon)
-* Digimon 5:
-     * 14D19E98 digimon value (Etemon)
-     * 14D19EA8 digimon to evolve (Metal Etemon)
-* Digimon 6:
-     * 14D19EA4 digimon value (Leomon)
-     * 14D19EB4 digimon to evolve (Panyjamon)
+* 50% chance (MetalMamemon):
+     * Digimon 1:
+          * 14D19E6C digimon value (Greymon)
+          * 14D19E78 digimon to evolve (Metal Greymon)
+     * Digimon 2:
+          * 14D19E74 digimon value (Seadramon)
+          * 14D19E84 digimon to evolve (Gigadramon)
+     * Digimon 3:
+          * 14D19E80 digimon value (Elecmon)
+          * 14D19E90 digimon to evolve (Unimon)
+     * Digimon 4:
+          * 14D19E8C digimon value (Devimon)
+          * 14D19E9C digimon to evolve (Andromon)
+     * Digimon 5:
+          * 14D19E98 digimon value (Etemon)
+          * 14D19EA8 digimon to evolve (Metal Etemon)
+     * Digimon 6:
+          * 14D19EA4 digimon value (Leomon)
+          * 14D19EB4 digimon to evolve (Panyjamon)
 
-2) 10% chance:
-* Digimon 1:
-     * 14D19E10 digimon value (Greymon)
-     * 14D19E1C digimon to evolve (Machinedramon, 3E)
-* Digimon 2:
-     * 14D19E18 digimon value (Seadramon)
-     * 14D19E28 digimon to evolve (Machinedramon, 3E)
-* Digimon 3:
-     * 14D19E24 digimon value (Elecmon)
-     * 14D19E34 digimon to evolve (Panyjamon)
-* Digimon 4:
-     * 14D19E30 digimon value (Devimon)
-     * 14D19E40 digimon to evolve (Vademon)
-* Digimon 5:
-     * 14D19E3C digimon value (Etemon)
-     * 14D19E4C digimon to evolve (Andromon)
-* Digimon 6:
-     * 14D19E48 digimon value (Leomon)
-     * 14D19E58 digimon to evolve (Adromon)
+* 10% chance:
+     * Digimon 1:
+          * 14D19E10 digimon value (Greymon)
+          * 14D19E1C digimon to evolve (Machinedramon, 3E)
+     * Digimon 2:
+          * 14D19E18 digimon value (Seadramon)
+          * 14D19E28 digimon to evolve (Machinedramon, 3E)
+     * Digimon 3:
+          * 14D19E24 digimon value (Elecmon)
+          * 14D19E34 digimon to evolve (Panyjamon)
+     * Digimon 4:
+          * 14D19E30 digimon value (Devimon)
+          * 14D19E40 digimon to evolve (Vademon)
+     * Digimon 5:
+          * 14D19E3C digimon value (Etemon)
+          * 14D19E4C digimon to evolve (Andromon)
+     * Digimon 6:
+          * 14D19E48 digimon value (Leomon)
+          * 14D19E58 digimon to evolve (Adromon)
+
+
+
+### Factorial Town changes from 1.11.5 
+
+Offset to change the digimon that can evolve in Factorial Town (just a byte):
+* 14054453 digimon 1 (Mamemon)
+* 14054457 digimon 2 (Greymon)
+* 1405445B digimon 3 (Devimon)
+* 1405445F digimon 4 (Seadramon)
+* 1405446F digimon 5 (Elecmon)
+* 14054473 digimon 6 (Etemon)
+* 14054477 digimon 7 (Leomon)
+* 1405447A digimon 8 (Nanimon)
+
+
+Offset to change the evolutions the digimon can have (just a byte):
+
+* 50% chance:
+
+     * Digimon 1:
+          * 140546DB digimon value (Mamemon)
+          * 140546E5 digimon to evolve (Metal Mamemon)
+     * Digimon 2:
+          * 140546EF digimon value (Greymon)
+          * 140546F9 digimon to evolve (Metal Greymon)
+     * Digimon 3:
+          * 14054703 digimon value (Devimon)
+          * 1405470D digimon to evolve (Andromon)
+     * Digimon 4:
+          * 14054717 digimon value (Seadramon)
+          * 14054721 digimon to evolve (Gigadramon)
+     * Digimon 5:
+          * 1405472B digimon value (Elecmon)
+          * 14054735 digimon to evolve (Unimon)
+     * Digimon 6:
+          * 1405473F digimon value (Etemon)
+          * 14054749 digimon to evolve (Metal Etemon)
+     * Digimon 7:
+          * 14054753 digimon value (Leomon)
+          * 1405475D digimon to evolve (Panyjamon)
+     * Digimon 8 (Nanimon):
+          * 14054765 digimon to evolve (Giromon)
+
+* 10% chance:
+
+     * Digimon 1:
+          * 140545E1 digimon value (Mamemon)
+          * 140545EB digimon to evolve (Giromon)
+     * Digimon 2:
+          * 140545F5 digimon value (Greymon)
+          * 140545FF digimon to evolve (Machinedramon, 3E)
+     * Digimon 3:
+          * 14054609 digimon value (Devimon)
+          * 14054613 digimon to evolve (Vademon)
+     * Digimon 4:
+          * 1405461D digimon value (Seadramon)
+          * 14054627 digimon to evolve (Machinedramon, 3E)
+     * Digimon 5:
+          * 14054631 digimon value (Elecmon)
+          * 1405463B digimon to evolve (Panyjamon)
+     * Digimon 6:
+          * 14054645 digimon value (Etemon)
+          * 1405464F digimon to evolve (Andromon)
+     * Digimon 7:
+          * 14054659 digimon value (Leomon)
+          * 14054663 digimon to evolve (MetalEtemon)
+     * Digimon 8 (Nanimon):
+          * 1405466B digimon to evolve (Megadramon)
+
+
+* Super remodel
+     * 14054923 Evolution chance: 72%
+
+     * Digimon 1:
+          * 14054815 digimon value (MetalGreymon)         
+     * Digimon 2:
+          * 14054819 digimon value (MetalMamemon)         
+     * Digimon 3:
+          * 1405481D digimon value (Andromon)         
+     * Digimon 4:
+          * 14054821 digimon value (Megadramon)          
+     * Digimon 5:
+          * 14054825 digimon value (Gigadramon)     
+     * Evolution target:
+          * 1405495D digimon to evolve (Machinedramon)
 
 
 ![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/a7047d70-b61a-4a37-b46a-df1678fe2586)
 
 _Elecmon being accepted for a remodel_
+
+
 
 ## Possible Issues
 
