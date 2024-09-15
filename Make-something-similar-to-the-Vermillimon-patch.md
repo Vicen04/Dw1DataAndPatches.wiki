@@ -1,5 +1,5 @@
 # Introduction
-This is a tutotial to change textures to digimon, so you can play with something like "BlueMeramon" or "ToyAgumon". Just remember that this is just a skin change of an existing digimon.
+This is a tutorial to change textures to digimon, so you can play with something like "BlueMeramon" or "ToyAgumon". Just remember that this is just a skin change of an existing digimon.
 
 # Changing the texture
 Well, you will not really change the texture, but the colour of the texture. Here is a simple way to do it
