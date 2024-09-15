@@ -8,7 +8,7 @@ The goals of this wiki are the following:
 
 Links to each section:
 1. [Bugs, glitches, exploits fixed and improvements](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
-2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Hack-data)
+2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Vice-hack-data)
 3. [Other data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Other-data)
 4. [Curling Randomizer](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Curling-Randomizer)
 5. [Digimon texture change tutorial](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Make-something-similar-to-the-Vermillimon-patch)
