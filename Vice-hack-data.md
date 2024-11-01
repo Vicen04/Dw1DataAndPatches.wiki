@@ -104,10 +104,13 @@ I'll list a few offsets that can be modified safely:
 * 14D19D41 Gigadramon Pre Evolutions in the chart (5 different, 1 byte each): you can change these, a FF means no digimon
 * 14D19D46 Metal Etemon Pre Evolutions in the chart (5 different, 1 byte each): you can change these, a FF means no digimon
 
+![image](https://github.com/user-attachments/assets/757fa696-22b2-41ad-9893-766c0963885e)
+
+_Chart in 2.0_
 
 ![image](https://github.com/Vicen04/Dw1DataAndPatches/assets/44115312/d4410534-b64e-4e9a-bb4d-60e5f1626ed1)
 
-_Example of the chart_
+_Old chart_
 
 
 ### Factorial Town changes before 1.11.5 
