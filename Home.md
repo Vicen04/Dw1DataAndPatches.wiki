@@ -7,7 +7,7 @@ The goals of this wiki are the following:
 * How to install the patch
 
 Links to each section:
-1. [Bugs, glitches, exploits fixed and improvements](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches-and-exploits)
+1. [Bugs, glitches, exploits fixed and improvements](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Bugs,-glitches,-exploits-and-improvements)
 2. [Hack data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Vice-hack-data)
 3. [Other data](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Other-data)
 4. [Curling Randomizer](https://github.com/Vicen04/Dw1DataAndPatches/wiki/Curling-Randomizer)
