@@ -20,9 +20,23 @@ Links to each section:
 1. Obtain the game, it has to be in a **BIN/CUE format**
 
 ### **Option 1**
-2. Use the installer I made: [Digimon patch installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Digimon_Installer)
+2. Use the installer I made: [Digimon patch installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Digimon_Installer_2)
 
 ### **Option 2**
+
+Windows users:
 2. Download PPF-O-matic 3
-3. Download the necessary **PPF/RAR** files located at the releases
+3. Download the necessary **PPF/RAR/ZIP** files located at the releases
 4. Use PPF-O-Matic to apply the patches only to the **BIN file**
+
+
+Mac users:
+2. Download ApplyPPF
+3. Download the necessary **PPF/RAR/ZIP** files located at the releases
+4. Use ApplyPPF to apply the patches only to the **BIN file**
+
+
+Android users:
+2. Download Unipatcher
+3. Download the necessary **PPF/RAR/ZIP** files located at the releases
+4. Use Unipatcher to apply the patches only to the **BIN file**
