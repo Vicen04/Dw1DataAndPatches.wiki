@@ -34,6 +34,8 @@ No, saves should be compatible between versions. There are a few exceptions:
 
 You can safely also change a Vice version while using the same save file: go from 2.0 to 2.1 with the same save file, etc...
 
+NOTE: This only applies to normal saves (sleep, in Jijimon's house or the ending), savestates are not compatible between versions or patches.
+
 
 ### How can I randomize Hardcore?
 You can only randomize a vanilla hardcore file as of now:
