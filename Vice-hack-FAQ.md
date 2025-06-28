@@ -54,6 +54,8 @@ You can only randomize a vanilla hardcore file as of now:
 
 **For Vice 2.1:** Check the stats menu, it should be pretty different.
 
+**For Vice 2.2:** The tecniques damage number should have a slightly different position.
+
 ### Why the features shown in X stream/video are not appearing?
 Those might have been part of an optional patch, check the description of those to match the video or try to ask the person about which optional patches were used.
 
