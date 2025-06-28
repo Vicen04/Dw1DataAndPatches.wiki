@@ -6,13 +6,17 @@
 
 Refer to the wiki main page for that.
 
-### Can I apply 2.1 to my 2.0 Bin?
+### Can I apply 2.1 to my 2.0 Bin or apply 2.2 to my 2.1 BIN?
 
 No, you should get a fresh vanilla ROM before starting the patching process again. 
 
-**Vice 2.1** has too many differences from **Vice 2.0** to be compatible.
+**Vice 2.1** has too many differences from **Vice 2.0** and **Vice 2.2** to be compatible.
 
 ### What are the different installers for?
+
+* **Vice 2.2 installer:** Apply the Vice hack and any optional patches compatible with it. You must always use a vanilla file for this installer.
+
+* **Randomizer installer:** Randomize a Vice hack 2.2 as of now, make sure it is that version.
 
 * **Vice 2.0/2.1 installer:** Apply the Vice hack and any optional patches compatible with it. You must always use a vanilla file for this installer.
 
