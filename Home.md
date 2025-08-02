@@ -20,10 +20,8 @@ Links to each section:
 1. Obtain the game, it has to be in a **BIN/CUE format**
 
 ### **Option 1**
-2. For 2.2: 
-   Use the installer I made: [Digimon new installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/New_Installer)
-
-   2.1 installer (Windows only): [Digimon patch installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Digimon_Installer_2)
+2.  *  Use the installer I made: [Digimon new installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/New_Installer) 
+    * 2.1 Installer (Windows only): [Digimon patch installer](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Digimon_Installer_2)
 
 ### **Option 2**
 
