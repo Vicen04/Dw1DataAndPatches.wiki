@@ -43,5 +43,5 @@ Links to each section:
 **Android** users:
 
 2. Download Unipatcher
-3. Download the necessary **PPF/RAR/ZIP** files located at the releases: [2.2 Standalone patches](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/New_Installer), [2.1/2.0 version](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Vice_hack_2.0)
+3. Download the necessary **PPF/RAR/ZIP** files located at the releases: --- [2.2 Standalone patches](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/New_Installer) ---- [2.1/2.0 version](https://github.com/Vicen04/Dw1DataAndPatches/releases/tag/Vice_hack_2.0)
 4. Use Unipatcher to apply the patches only to the **BIN file**
